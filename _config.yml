@@ -220,10 +220,7 @@ include:
     "_pages",
     "assets/DSCF6671.jpeg",
     "assets/img/profile-placeholder.svg",
-    "assets/img/favicon.svg",
-    "assets/img/favicon.png",
     "assets/img/favicon-m.png",
-    "favicon.ico",
     "assets/pdf/Matthijs_van_der_Lende_CV.pdf",
   ]
 exclude:

@@ -12,7 +12,7 @@ nav_order: 3
 
 In the **AI Engineering Practical (2025–2026)**, I supported four teams working on industry projects. This involved weekly advisor meetings with the teams throughout their internships, staying in contact with company stakeholders, and giving feedback on the teams' progress. The teams worked with [UMCG](https://www.umcg.nl/), [Waterlaboratorium Noord](https://wln.nl/), [Gasunie](https://www.gasunie.nl/), and [AI-InfraSolutions](https://ai-infrasolutions.com/) on projects involving PET/CT-based toxicity prediction, drinking-water quality alerts, electricity-price forecasting, and streetlight detection from mobile-mapping data.
 
-In the **Reinforcement Learning Practical (2024–2025)**, I supervised multiple student research projects in (deep) reinforcement learning.
+In the **Reinforcement Learning Practical (2024–2025 and 2026–2027)**, I supervise student research projects in (deep) reinforcement learning. In 2026–2027, building on [my NLDL 2025 paper](https://proceedings.mlr.press/v265/lende25a.html), my students replace the neural networks in PPO with sparse variational and deep Gaussian processes to test whether the agent's uncertainty estimates are reliable and useful for exploration. Other students are building benchmarks for the [stability gap](https://arxiv.org/abs/2205.13452) in reinforcement learning: the sharp drop in performance on an old task when an agent starts learning a new one.
 
 ### Teaching Assistant
 
@@ -22,21 +22,21 @@ I work as a Teaching Assistant within the Artificial Intelligence and Computing 
 
 Courses I have supported include:
 
-- **Reinforcement Learning (2023–2027)**
 - **Responsible AI (MSc, 2026–2027)**
+- **Deep Learning (MSc, 2025–2027)**
+- **Reinforcement Learning Practical (2024–2025, 2026–2027)**
+- **Reinforcement Learning (2023–2027)**
 - **AI Engineering Practical (2025–2026)**
-- **Deep Learning (MSc, 2025–2026)**
-- **Trustworthy and Explainable AI (MSc, 2025–2026)**
 - **Deep Reinforcement Learning (MSc, 2025–2026)**
+- **Trustworthy and Explainable AI (MSc, 2025–2026)**
 - **Uncertainty in Machine Learning (2024–2026)**
-- **Reinforcement Learning Practical (2024–2025)**
 - **Introduction to Machine Learning (2024–2025)**
 - **Natural Language Processing (2024–2025)**
-- **Knowledge and Agent Systems (2022–2024)**
 - **C++ Fundamentals (2023–2024)**
 - **Programming in C++ (2023–2024)**
-- **Signals and Systems (2022–2023)**
+- **Knowledge and Agent Systems (2022–2024)**
 - **Object Oriented Programming (2022–2023)**
+- **Signals and Systems (2022–2023)**
 - **Algorithms and Data Structures (2021–2023)**
 - **Imperative Programming (2021–2022)**
 
