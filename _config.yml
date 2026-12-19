@@ -216,13 +216,7 @@ kramdown:
 
 # Includes & excludes
 include:
-  [
-    "_pages",
-    "assets/DSCF6671.jpeg",
-    "assets/img/profile-placeholder.svg",
-    "assets/img/favicon-m.png",
-    "assets/pdf/Matthijs_van_der_Lende_CV.pdf",
-  ]
+  ["_pages", "assets/DSCF6671.jpeg", "assets/img/profile-placeholder.svg", "assets/img/favicon-m.png", "assets/pdf/Matthijs_van_der_Lende_CV.pdf"]
 exclude:
   - assets/audio/
   - assets/video/
