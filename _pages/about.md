@@ -22,7 +22,7 @@ I am currently a Master's student in Artificial Intelligence at the [University 
 
 Alongside my studies, I was a Research Fellow at [Apart Research](https://apartresearch.com/), where I worked on mechanistic interpretability. I have also been involved with [SAIN Groningen](https://safeainetherlands.org/chapters/groningen), including its discussion groups. I have taught and supervised student projects at the University of Groningen and completed internships in data science and machine learning at [Novigenix](https://novigenix.com/) and [Nuwa Innovation](https://nuwapen.com/).
 
-I expect to graduate around January 2027 and am looking for a PhD position.
+I expect to graduate around January 2027 and am looking for PhD positions and research roles in industry.
 
 <!-- I am also interested in how these areas connect in foundation models. -->
 
